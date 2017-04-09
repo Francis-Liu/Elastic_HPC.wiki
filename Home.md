@@ -4,7 +4,7 @@ Install Condor
     wget -qO - http://research.cs.wisc.edu/htcondor/ubuntu/HTCondor-Release.gpg.key | sudo apt-key add -
     sudo apt-get update
     sudo apt-get install condor
-    sudo vim /etc/condor/condor_config
+    sudo vim /etc/condor/condor_config; # change CONDOR_HOST = HEAD NODE IP, add DAEMON_LIST = MASTER, STARTD, add hostip, hostname to ALLOW_WRITE
     sudo vim /etc/hosts; # change the 'public_ip localhost' entry
     sudo /etc/init.d/condor restart
     sudo condor_reconfig
