@@ -7,3 +7,11 @@ Install Condor
     sudo vim /etc/condor/condor_config
     sudo vim /etc/hosts; # change entry
     sudo /etc/init.d/condor restart
+    sudo condor_reconfig
+
+Important Files and Directories
+
+    $ condor_config_val STARTD_LOG
+    /var/log/condor/StartLog
+    $ ls /etc/condor
+    condor_config  config.d  ganglia.d
