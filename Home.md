@@ -5,7 +5,7 @@ Install Condor
     sudo apt-get update
     sudo apt-get install condor
     sudo vim /etc/condor/condor_config
-    sudo vim /etc/hosts; # change entry
+    sudo vim /etc/hosts; # change the 'public_ip localhost' entry
     sudo /etc/init.d/condor restart
     sudo condor_reconfig
 
